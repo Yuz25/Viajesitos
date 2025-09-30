@@ -1,0 +1,90 @@
+/* Creado por [Tu Nombre] - [Fecha] */
+
+/* ----- Parte 1: Conexión y Conceptos Básicos ----- */
+body {
+    background-color: #f4f4f9;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#encabezado-principal {
+    text-align: center;
+    color: darkblue;
+    font-size: 40px;
+    padding: 20px;
+}
+
+/* ----- Parte 2: Modelo de Caja ----- */
+.tarjeta-destino {
+    border: 1px solid lightgray;
+    padding: 16px;
+    margin: 20px auto; /* Centra la tarjeta */
+    width: 90%; /* Aumentamos el ancho */
+    position: relative; /* Para que funcione el absolute de la etiqueta */
+    background-color: #fff;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+    overflow: auto; /* Para que la tarjeta contenga la imagen flotante */
+}
+
+/* ----- Parte 3: Tipografía y Selectores Avanzados ----- */
+.destacado {
+    font-weight: bold;
+    background-color: yellow;
+    padding: 2px 5px;
+}
+
+.menu-navegacion a {
+    text-decoration: none;
+    margin: 0 15px;
+    color: black;
+    font-weight: bold;
+}
+
+.menu-navegacion a:hover {
+    color: darkred;
+}
+
+/* ----- Parte 4: Posicionamiento y Layout ----- */
+.tarjeta-destino img {
+    float: left;
+    margin-right: 15px;
+    max-width: 300px;
+}
+
+.etiqueta-nuevo {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: crimson;
+    color: white;
+    padding: 5px 10px;
+    font-size: 14px;
+    border-radius: 5px;
+}
+
+.menu-navegacion {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #ddd;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+}
+
+/* ----- Parte 5: Responsive ----- */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Estilos para pantallas pequeñas (móviles) */
+@media (max-width: 600px) {
+    #encabezado-principal {
+        font-size: 28px;
+    }
+    .tarjeta-destino {
+        width: 100%;
+    }
+}
